@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chartpick Uploader — YouTube upload automation</title>
+<meta name="description" content="Chartpick Uploader is a personal automation tool that publishes video content to its operator's own YouTube channel through the YouTube Data API v3.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">CP</span>
+      <span class="brand-text">Chartpick Uploader</span>
+    </a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">YouTube Data API v3 · personal automation</p>
+      <h1>Chartpick Uploader</h1>
+      <p class="lead">
+        A private, single-operator tool that publishes stock-chart analysis videos to the
+        operator's <strong>own</strong> YouTube channel. It handles the repetitive parts of
+        publishing — uploading the file, setting the title, description and tags, attaching
+        English captions, scheduling the release, and posting the first comment.
+      </p>
+      <p class="lead-sub">
+        Chartpick Uploader does not serve other users, does not manage anyone else's account,
+        and does not provide analytics, advertising or any other YouTube data to third parties.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="/privacy.html">Read the Privacy Policy</a>
+        <a class="btn ghost" href="mailto:kskyou555@gmail.com">kskyou555@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>What it does</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Uploads to one owned channel</h3>
+        <p>
+          Sends a finished MP4 to the channel
+          <em>Chartpick US Stocks</em> (차트픽 미국주식) that the operator owns. The OAuth
+          grant belongs to that channel's owner and to no one else.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Fills in the publishing metadata</h3>
+        <p>
+          Sets the title, description and tags of each video, and sets the thumbnail image,
+          following the operator's own editorial rules.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Attaches English captions</h3>
+        <p>
+          Uploads a caption track (.srt) generated from the script so that viewers outside
+          Korea can read the narration.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Schedules and comments</h3>
+        <p>
+          Sets the scheduled publish time for a video, and posts the operator's own first
+          comment on the videos the channel publishes.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <div>
+            <h3>One-time Google sign-in by the owner</h3>
+            <p>The channel owner authorises Chartpick Uploader once, granting the YouTube upload and comment scopes.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <div>
+            <h3>Video prepared on the operator's own machine</h3>
+            <p>The video, thumbnail and caption file are produced locally from the operator's own market research.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <div>
+            <h3>Published through the YouTube Data API</h3>
+            <p>The tool calls the YouTube Data API v3 to upload the video and set its metadata, captions and schedule.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>Scope of Google user data</h2>
+    <p class="body-text">
+      Chartpick Uploader requests only two OAuth scopes:
+      <code>https://www.googleapis.com/auth/youtube.upload</code> and
+      <code>https://www.googleapis.com/auth/youtube.force-ssl</code>.
+      It reads no one else's data, keeps no copy of Google user data on any server, and does not
+      transfer any Google user data to third parties. The full details are in the
+      <a href="/privacy.html">Privacy Policy</a>.
+    </p>
+    <p class="body-text">
+      Chartpick Uploader's use of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+  </section>
+
+  <section class="wrap section contact">
+    <h2>Contact</h2>
+    <p class="body-text">
+      Operator and developer: 권성규 (Kwon Seong-gyu)<br>
+      Email: <a href="mailto:kskyou555@gmail.com">kskyou555@gmail.com</a>
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Chartpick Uploader</p>
+    <p><a href="/privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+</body>
+</html>
